@@ -5,7 +5,7 @@
       "detail": "Latest results: 2026-12-03.",
       "state": "passing",
       "issue_url": null,
-      "checked_at": "2026-12-03T03:39:08+00:00"
+      "checked_at": "2026-12-03T08:46:45+00:00"
     },
     "kappa_floor": {
       "name": "Weighted kappa below floor",
@@ -29,5 +29,5 @@
       "checked_at": "2026-12-03T03:39:09+00:00"
     }
   },
-  "checked_at": "2026-12-03T03:39:09+00:00"
+  "checked_at": "2026-12-03T08:46:45+00:00"
 }
