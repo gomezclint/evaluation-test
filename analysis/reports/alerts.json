@@ -2,32 +2,32 @@
   "rules": {
     "freshness": {
       "name": "No fresh daily results",
-      "detail": "Latest results: 2026-12-04.",
+      "detail": "Latest results: 2026-12-05.",
       "state": "passing",
       "issue_url": null,
-      "checked_at": "2026-12-04T15:43:21+00:00"
+      "checked_at": "2026-12-05T13:11:46+00:00"
     },
     "kappa_floor": {
       "name": "Weighted kappa below floor",
-      "detail": "2026-12-04: kappa 0.22, below floor 0.40.",
-      "state": "firing",
-      "issue_url": "https://github.com/gomezclint/evaluation-test/issues/29",
-      "checked_at": "2026-12-04T05:06:41+00:00"
+      "detail": "2026-12-05: kappa 0.59 (floor 0.40).",
+      "state": "passing",
+      "issue_url": null,
+      "checked_at": "2026-12-05T13:11:49+00:00"
     },
     "major_recall": {
       "name": "Major errors under-called",
-      "detail": "2026-12-04: 2 of 5 majors caught (recall 0.40, floor 0.60).",
-      "state": "firing",
-      "issue_url": "https://github.com/gomezclint/evaluation-test/issues/31",
-      "checked_at": "2026-12-04T05:06:43+00:00"
+      "detail": "Only 1 major error(s) on the latest day (need 3).",
+      "state": "no_data",
+      "issue_url": null,
+      "checked_at": "2026-12-05T13:11:49+00:00"
     },
     "kappa_drop": {
       "name": "Sudden drop in agreement",
-      "detail": "2026-12-04: kappa 0.22 vs. 7-day median 0.32.",
+      "detail": "2026-12-05: kappa 0.59 vs. 7-day median 0.26.",
       "state": "passing",
       "issue_url": null,
-      "checked_at": "2026-12-04T05:06:43+00:00"
+      "checked_at": "2026-12-05T13:11:49+00:00"
     }
   },
-  "checked_at": "2026-12-04T15:43:21+00:00"
+  "checked_at": "2026-12-05T13:11:49+00:00"
 }
