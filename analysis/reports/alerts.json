@@ -2,10 +2,10 @@
   "rules": {
     "freshness": {
       "name": "No fresh daily results",
-      "detail": "Latest results: 2026-12-11.",
-      "state": "passing",
-      "issue_url": null,
-      "checked_at": "2026-12-11T20:41:55+00:00"
+      "detail": "Latest results are 1 day(s) old (2026-12-11). Check the Actions tab.",
+      "state": "firing",
+      "issue_url": "https://github.com/gomezclint/evaluation-test/issues/36",
+      "checked_at": "2026-12-12T00:15:01+00:00"
     },
     "kappa_floor": {
       "name": "Weighted kappa below floor",
@@ -29,5 +29,5 @@
       "checked_at": "2026-12-11T20:41:58+00:00"
     }
   },
-  "checked_at": "2026-12-11T20:41:58+00:00"
+  "checked_at": "2026-12-12T00:15:01+00:00"
 }
