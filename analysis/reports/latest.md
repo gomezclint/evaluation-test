@@ -1,8 +1,8 @@
 # SQL analysis report
 
-Generated 2026-12-20 10:00 UTC from the repository's result files. Each section is one query in `analysis/queries/`.
+Generated 2026-12-21 11:41 UTC from the repository's result files. Each section is one query in `analysis/queries/`.
 
-Tables loaded: `daily_history` (77 rows), `daily_results` (1516 rows), `regression_history` (6 rows), `regression_items` (156 rows)
+Tables loaded: `daily_history` (78 rows), `daily_results` (1536 rows), `regression_history` (6 rows), `regression_items` (156 rows)
 
 ## Judge bias
 
@@ -12,9 +12,9 @@ Query: `01_judge_bias.sql`
 
 | outcome | translations | percent | of_which_missed_majors |
 |---|---|---|---|
-| Agreed | 818 | 54 | 0 |
-| Judge over-called severity | 482 | 31.8 | 0 |
-| Judge under-called severity | 216 | 14.2 | 82 |
+| Agreed | 826 | 53.8 | 0 |
+| Judge over-called severity | 491 | 32 | 0 |
+| Judge under-called severity | 219 | 14.3 | 82 |
 
 ## Weekly trend
 
@@ -24,6 +24,7 @@ Query: `02_weekly_trend.sql`
 
 | week_starting | days | avg_accuracy | avg_macro_f1 | avg_weighted_kappa | lowest_weighted_kappa |
 |---|---|---|---|---|---|
+| 2026-12-21 | 1 | 0.4 | 0.25 | 0.13 | 0.13 |
 | 2026-12-14 | 6 | 0.58 | 0.46 | 0.3 | 0.18 |
 | 2026-12-07 | 7 | 0.54 | 0.41 | 0.24 | 0.08 |
 | 2026-11-30 | 6 | 0.5 | 0.41 | 0.34 | 0.01 |
@@ -35,7 +36,6 @@ Query: `02_weekly_trend.sql`
 | 2026-10-19 | 7 | 0.54 | 0.35 | 0.32 | 0.2 |
 | 2026-10-12 | 7 | 0.56 | 0.46 | 0.27 | -0.13 |
 | 2026-10-05 | 7 | 0.47 | 0.39 | 0.35 | -0.08 |
-| 2026-09-28 | 2 | 0.45 | 0.35 |  |  |
 
 ## Kappa vs. 7-day median
 
@@ -45,6 +45,7 @@ Query: `03_rolling_baseline.sql`
 
 | date | weighted_kappa | median_prior_7_days | difference | days_in_window |
 |---|---|---|---|---|
+| 2026-12-21 | 0.13 | 0.24 | -0.11 | 6 |
 | 2026-12-20 | 0.18 | 0.24 | -0.07 | 6 |
 | 2026-12-19 | 0.32 | 0.21 | 0.11 | 6 |
 | 2026-12-18 | 0.65 | 0.18 | 0.47 | 6 |
@@ -58,7 +59,6 @@ Query: `03_rolling_baseline.sql`
 | 2026-12-09 | 0.25 | 0.41 | -0.16 | 6 |
 | 2026-12-08 | 0.46 | 0.32 | 0.14 | 6 |
 | 2026-12-07 | 0.5 | 0.32 | 0.18 | 6 |
-| 2026-12-06 | 0.01 | 0.32 | -0.31 | 6 |
 
 ## Hardest golden items
 
