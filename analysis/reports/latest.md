@@ -1,8 +1,8 @@
 # SQL analysis report
 
-Generated 2026-12-28 12:56 UTC from the repository's result files. Each section is one query in `analysis/queries/`.
+Generated 2026-12-29 12:16 UTC from the repository's result files. Each section is one query in `analysis/queries/`.
 
-Tables loaded: `daily_history` (85 rows), `daily_results` (1676 rows), `regression_history` (6 rows), `regression_items` (156 rows)
+Tables loaded: `daily_history` (86 rows), `daily_results` (1694 rows), `regression_history` (6 rows), `regression_items` (156 rows)
 
 ## Judge bias
 
@@ -12,9 +12,9 @@ Query: `01_judge_bias.sql`
 
 | outcome | translations | percent | of_which_missed_majors |
 |---|---|---|---|
-| Agreed | 886 | 52.9 | 0 |
-| Judge over-called severity | 547 | 32.6 | 0 |
-| Judge under-called severity | 243 | 14.5 | 85 |
+| Agreed | 893 | 52.7 | 0 |
+| Judge over-called severity | 556 | 32.8 | 0 |
+| Judge under-called severity | 245 | 14.5 | 85 |
 
 ## Weekly trend
 
@@ -24,7 +24,7 @@ Query: `02_weekly_trend.sql`
 
 | week_starting | days | avg_accuracy | avg_macro_f1 | avg_weighted_kappa | lowest_weighted_kappa |
 |---|---|---|---|---|---|
-| 2026-12-28 | 1 | 0.55 | 0.37 | 0 | 0 |
+| 2026-12-28 | 2 | 0.47 | 0.3 | 0.03 | 0 |
 | 2026-12-21 | 7 | 0.41 | 0.31 | 0.02 | -0.25 |
 | 2026-12-14 | 6 | 0.58 | 0.46 | 0.3 | 0.18 |
 | 2026-12-07 | 7 | 0.54 | 0.41 | 0.24 | 0.08 |
@@ -45,6 +45,7 @@ Query: `03_rolling_baseline.sql`
 
 | date | weighted_kappa | median_prior_7_days | difference | days_in_window |
 |---|---|---|---|---|
+| 2026-12-29 | 0.05 | 0 | 0.05 | 7 |
 | 2026-12-28 | 0 | 0.03 | -0.03 | 7 |
 | 2026-12-27 | 0.51 | 0.03 | 0.48 | 7 |
 | 2026-12-26 | 0.04 | 0.03 | 0.01 | 7 |
@@ -58,7 +59,6 @@ Query: `03_rolling_baseline.sql`
 | 2026-12-18 | 0.65 | 0.18 | 0.47 | 6 |
 | 2026-12-17 | 0.24 | 0.15 | 0.09 | 6 |
 | 2026-12-16 | 0.25 | 0.15 | 0.1 | 6 |
-| 2026-12-14 | 0.19 | 0.17 | 0.02 | 7 |
 
 ## Hardest golden items
 
