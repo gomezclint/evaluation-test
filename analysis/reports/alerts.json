@@ -2,32 +2,32 @@
   "rules": {
     "freshness": {
       "name": "No fresh daily results",
-      "detail": "Latest results: 2027-01-01.",
+      "detail": "Latest results: 2027-01-02.",
       "state": "passing",
       "issue_url": null,
-      "checked_at": "2027-01-01T15:39:10+00:00"
+      "checked_at": "2027-01-02T11:16:47+00:00"
     },
     "kappa_floor": {
       "name": "Weighted kappa below floor",
-      "detail": "2027-01-01: kappa 0.44 (floor 0.40).",
-      "state": "passing",
-      "issue_url": null,
-      "checked_at": "2027-01-01T12:30:45+00:00"
+      "detail": "2027-01-02: kappa 0.28, below floor 0.40.",
+      "state": "firing",
+      "issue_url": "https://github.com/gomezclint/evaluation-test/issues/44",
+      "checked_at": "2027-01-02T11:16:48+00:00"
     },
     "major_recall": {
       "name": "Major errors under-called",
       "detail": "Only 0 major error(s) on the latest day (need 3).",
       "state": "no_data",
       "issue_url": null,
-      "checked_at": "2027-01-01T12:30:45+00:00"
+      "checked_at": "2027-01-02T11:16:48+00:00"
     },
     "kappa_drop": {
       "name": "Sudden drop in agreement",
-      "detail": "2027-01-01: kappa 0.44 vs. 7-day median 0.05.",
+      "detail": "2027-01-02: kappa 0.28 vs. 7-day median 0.26.",
       "state": "passing",
       "issue_url": null,
-      "checked_at": "2027-01-01T12:30:45+00:00"
+      "checked_at": "2027-01-02T11:16:48+00:00"
     }
   },
-  "checked_at": "2027-01-01T15:39:10+00:00"
+  "checked_at": "2027-01-02T11:16:48+00:00"
 }
